@@ -9,10 +9,6 @@
   I am passionate about web development and building innovative software projects.
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=snehajha2005&label=👀%20Profile%20Views&color=ff69b4&style=flat-square" alt="SnehaJha" />
-</p>
-
 <img align="right" height="250" width="350" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif">
 
 ### 💡 About Me
@@ -78,7 +74,13 @@
 
 ---
 
+### 📈 Contribution Activity Graph
 
+<p align="center">
+  <a href="https://github.com/snehajha2005">
+    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=snehajha2005&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" />
+  </a>
+</p>
 
 ---
 
@@ -89,5 +91,7 @@
 </p>
 
 ---
+
+
 
 
