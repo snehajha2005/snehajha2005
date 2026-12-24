@@ -78,13 +78,7 @@
 
 ---
 
-### 📈 Contribution Activity Graph
 
-<p align="center">
-  <a href="https://github.com/snehajha2005">
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=snehajha2005&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" />
-  </a>
-</p>
 
 ---
 
