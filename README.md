@@ -96,14 +96,6 @@
 
 ---
 
-### 💻 GitHub Commit Graph
-
-<p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=snehajha2005&theme=tokyonight" alt="GitHub Commit Graph" />
-</p>
-
----
-
 <p align="center">
   <b>✨ Thanks for visiting my profile! Happy Coding! 💻</b>
 </p>
